@@ -2,12 +2,12 @@
 title: "Manual Setup Honeywell Printer PC42ET PT POS"
 slug: "manual-setup-honeywell-printer-pc42et-pt-pos"
 excerpt: "M A N U A L U S E R G UIDE I N STALL A S I D A N S E T U P PR I N T ER H O NEY W ELL P C 4 2 E - T 1. Open control Panel 2. Pilih Device & Printer 3. Setelah driver terinstall…"
-category: ""
+category: "Lunak"
 status: "publish"
 author: "Admin EOS"
 featured_image: ""
 published_at: "2026-12-30T10:28:19.509Z"
-updated_at: "2026-12-30T10:28:19.509Z"
+updated_at: "2026-12-30T10:28:29.129Z"
 ---
 
 <p><strong>M</strong><strong>A</strong><strong>N</strong><strong>U</strong><strong>A</strong><strong>L</strong><strong> </strong><strong>U</strong><strong>S</strong><strong>E</strong><strong>R</strong><strong> </strong><strong>G</strong><strong>UIDE</strong><strong> </strong><strong>I</strong><strong>N</strong><strong>STALL</strong><strong>A</strong><strong>S</strong><strong>I</strong><strong> </strong><strong>D</strong><strong>A</strong><strong>N</strong><strong> </strong><strong>S</strong><strong>E</strong><strong>T</strong><strong>U</strong><strong>P</strong><strong> </strong><strong>PR</strong><strong>I</strong><strong>N</strong><strong>T</strong><strong>ER</strong><strong> </strong><strong>H</strong><strong>O</strong><strong>NEY</strong><strong>W</strong><strong>ELL</strong><strong> </strong><strong>P</strong><strong>C</strong><strong>4</strong><strong>2</strong><strong>E</strong><strong>-</strong><strong>T</strong></p>
