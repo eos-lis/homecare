@@ -1,5 +1,5 @@
 ---
-title: "Back Up dan Set Up Data User"
+title: "Back Up dan Set Up Data User Kantor POS 2027"
 slug: "back-up-dan-set-up-data-user"
 excerpt: "BACK UP PC LAMA Back Up username dan sandi Crome, Edge dan Mozila . Buka Crome . pilih => Password and Autofill => Google Pasword Manager. 2. Pilih setings => Export Pasword =>…"
 category: "Lunak"
@@ -7,7 +7,7 @@ status: "publish"
 author: "Admin EOS"
 featured_image: ""
 published_at: "2026-12-30T10:00:13.683Z"
-updated_at: "2026-12-30T10:00:13.683Z"
+updated_at: "2026-12-30T10:00:44.565Z"
 ---
 
 <h2><u><strong>BACK UP PC LAMA</strong></u></h2>
