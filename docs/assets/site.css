@@ -45,13 +45,6 @@ h1, h2, h3, h4, h5 { color: var(--ink); margin: 0; }
 .btn-outline { border-color: var(--accent); color: var(--accent); background: #fff; }
 .btn-outline:hover { background: var(--accent); color: #fff; }
 
-/* ---------- topbar ---------- */
-.topbar { background: var(--navy); color: #cbd5e1; font-size: 0.8rem; }
-.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 38px; }
-.topbar-tag { opacity: 0.75; text-align: center; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.topbar-admin { color: #93c5fd; text-decoration: none; font-weight: 600; }
-.topbar-admin:hover { color: #fff; }
-
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 60; background: rgba(255, 255, 255, 0.96);
@@ -352,7 +345,6 @@ h1, h2, h3, h4, h5 { color: var(--ink); margin: 0; }
   body.nav-open .nav { display: flex; }
   .nav a { padding: 12px 4px; border-bottom: 1px solid #f1f5f9; border-radius: 0; }
   .nav a.active::after { display: none; }
-  .topbar-tag { display: none; }
   .single-article { padding: 26px 22px; }
   .comments { padding: 22px 20px; }
 }
