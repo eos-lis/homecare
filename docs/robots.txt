@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eos-lis.github.io/homecare/sitemap.xml
