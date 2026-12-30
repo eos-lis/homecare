@@ -7,7 +7,7 @@ status: "publish"
 author: "Admin EOS"
 featured_image: ""
 published_at: "2026-12-30T10:00:13.683Z"
-updated_at: "2026-12-30T10:00:44.565Z"
+updated_at: "2026-12-30T10:17:08.732Z"
 ---
 
 <h2><u><strong>BACK UP PC LAMA</strong></u></h2>
@@ -87,4 +87,5 @@ updated_at: "2026-12-30T10:00:44.565Z"
 <li>Instal UPT</li>
 <li>Instal open VPN/Forticlain</li>
 <li>Seting Printer</li>
-</ol>
+</ol><div class="pdf-embed"></div>
+<p class="pdf-download"><a href="/uploads/Back-Up-dan-Set-Up-Data-User-my9zd7ms2281.pdf" target="_blank" rel="noopener">Buka PDF Back Up dan Set Up Data User.pdf di tab baru</a></p>
