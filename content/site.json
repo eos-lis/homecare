@@ -1,0 +1,21 @@
+{
+  "site_title": "EOS PT Lintas Integrasi Solusion",
+  "site_tagline": "Posting Informasi, Berita & Pengumuman Perusahaan",
+  "site_description": "Situs resmi informasi EOS PT Lintas Integrasi Solusion — pusat berita, pengumuman, layanan, dan kegiatan perusahaan.",
+  "site_url": "",
+  "admin_email": "info@lintasintegrasi.co.id",
+  "posts_per_page": "6",
+  "comments_enabled": "1",
+  "auto_approve_comments": "1",
+  "hero_title": "Pusat Informasi EOS PT Lintas Integrasi Solusion",
+  "hero_subtitle": "Dapatkan berita terbaru, pengumuman resmi, dan informasi layanan perusahaan dalam satu tempat.",
+  "footer_text": "EOS PT Lintas Integrasi Solusion — mitra solusi integrasi sistem dan teknologi informasi untuk bisnis Anda.",
+  "accent_color": "#2563eb",
+  "logo_url": "",
+  "github_repo": "eos-lis/homecare",
+  "github_branch": "main",
+  "github_content_dir": "content",
+  "drive_folder_id": "",
+  "drive_public": "1",
+  "seeded": "1"
+}
