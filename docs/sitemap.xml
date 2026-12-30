@@ -2,17 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://eos-lis.github.io/homecare/</loc><priority>1.0</priority></url>
   <url><loc>https://eos-lis.github.io/homecare/informasi/</loc><priority>0.8</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/kategori/faq/</loc><priority>0.6</priority></url>
   <url><loc>https://eos-lis.github.io/homecare/kategori/file-driver/</loc><priority>0.6</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/kategori/perangkat-keras/</loc><priority>0.6</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/kategori/perangkat-lunak/</loc><priority>0.6</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/kategori/tutorial-dan-solved/</loc><priority>0.6</priority></url>
+  <url><loc>https://eos-lis.github.io/homecare/kategori/keras/</loc><priority>0.6</priority></url>
+  <url><loc>https://eos-lis.github.io/homecare/kategori/lunak/</loc><priority>0.6</priority></url>
+  <url><loc>https://eos-lis.github.io/homecare/kategori/tutorial/</loc><priority>0.6</priority></url>
+  <url><loc>https://eos-lis.github.io/homecare/kategori/windows/</loc><priority>0.6</priority></url>
   <url><loc>https://eos-lis.github.io/homecare/halaman/kontak/</loc><priority>0.5</priority></url>
   <url><loc>https://eos-lis.github.io/homecare/halaman/tentang-kami/</loc><priority>0.5</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/5-alasan-integrasi-sistem-penting-bagi-efisiensi-operasional/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/workshop-digital-transformation-bersama-mitra-strategis/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/eos-raih-sertifikasi-iso-27001-untuk-keamanan-informasi/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/pengumuman-jadwal-pemeliharaan-server-q1-2027/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/eos-luncurkan-layanan-integrasi-sistem-enterprise-terbaru/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://eos-lis.github.io/homecare/informasi/selamat-datang-di-portal-informasi-eos/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://eos-lis.github.io/homecare/informasi/back-up-dan-set-up-pc-kantor-pos-2027/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
 </urlset>
